@@ -1,14 +1,16 @@
 # Keeps Rootling's free Supabase project from pausing.
-# Supabase pauses free projects after about a week with no activity. This runs a
-# tiny read against the database every 3 days (and can be run by hand from the
-# Actions tab). The key below is Rootling's publishable key: it is public by
-# design (the website already sends it to every visitor) and Row Level Security
-# means it can read nothing. The waitlist read returns an empty list.
+# Supabase pauses free projects after about a week of low activity; a read every
+# 3 days was not enough (the project paused on 20 Nov 2026). So this now runs
+# daily (and on demand from the Actions tab) and makes real activity: it writes
+# the one-row heartbeat through public.keep_alive(), reads the waitlist, and hits
+# the login service. The key below is Rootling's publishable key: it is public by
+# design (the website already sends it to every visitor), and Row Level Security
+# means it can read nothing and write only the heartbeat.
 name: Rootling keep-alive
 
 on:
   schedule:
-    - cron: '17 11 */3 * *'
+    - cron: '17 11 * * *'
   workflow_dispatch:
 
 permissions: {}
@@ -20,8 +22,23 @@ jobs:
     env:
       SUPABASE_URL: https://fjiahsgkqektwyaynaev.supabase.co
       SUPABASE_PUBLISHABLE_KEY: sb_publishable_8COrAZIW-89uYw7iXgvcGA_qjYwZ2nH
-      SITE_URL: https://rootling-psi.vercel.app
+      SITE_URL: https://www.rootling.space
     steps:
+      - name: Write the database heartbeat
+        run: |
+          status=$(curl -sS -o /tmp/beat -w '%{http_code}' -X POST \
+            -H "apikey: $SUPABASE_PUBLISHABLE_KEY" -H "Content-Type: application/json" \
+            -d '{}' "$SUPABASE_URL/rest/v1/rpc/keep_alive")
+          echo "Heartbeat answered HTTP $status: $(head -c 200 /tmp/beat)"
+          if [ "$status" != "200" ]; then
+            echo "::error::Heartbeat failed. If the project is paused, restore it at https://supabase.com/dashboard/project/fjiahsgkqektwyaynaev"
+            exit 1
+          fi
+      - name: Check the login service
+        run: |
+          status=$(curl -sS -o /dev/null -w '%{http_code}' -H "apikey: $SUPABASE_PUBLISHABLE_KEY" "$SUPABASE_URL/auth/v1/health")
+          echo "Auth health answered HTTP $status"
+          [ "$status" = "200" ] || { echo "::error::Supabase Auth did not answer normally"; exit 1; }
       - name: Ping the Supabase database
         run: |
           status=$(curl -sS -o /tmp/body -w '%{http_code}' \

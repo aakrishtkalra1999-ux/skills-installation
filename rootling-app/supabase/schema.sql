@@ -144,3 +144,24 @@ create policy "Parents read their subscription" on public.subscriptions
 -- The trigger functions run with elevated rights, so nobody may call them through the API.
 revoke execute on function public.handle_new_user() from public, anon, authenticated;
 revoke execute on function public.limit_children() from public, anon, authenticated;
+
+-- ---------------------------------------------------------------- keep-alive heartbeat
+-- Free Supabase projects pause after about a week of low activity. A daily GitHub
+-- Action (.github/workflows/rootling-keep-alive.yml) calls keep_alive(), which
+-- updates this one row so the project always shows real database activity.
+create table if not exists public.heartbeat (
+  id smallint primary key default 1 check (id = 1),
+  beat_at timestamptz not null default now(),
+  beats bigint not null default 0
+);
+alter table public.heartbeat enable row level security;
+-- No policies: nobody reads or writes the table directly; only keep_alive() touches it.
+
+create or replace function public.keep_alive() returns timestamptz
+language sql security definer set search_path = '' as $$
+  insert into public.heartbeat (id, beat_at, beats) values (1, now(), 1)
+  on conflict (id) do update set beat_at = now(), beats = public.heartbeat.beats + 1
+  returning beat_at;
+$$;
+revoke all on function public.keep_alive() from public;
+grant execute on function public.keep_alive() to anon, authenticated;
