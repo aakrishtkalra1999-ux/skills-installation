@@ -11,11 +11,18 @@
         "source": "github",
         "repo": "SimoneAvogadro/android-reverse-engineering-skill"
       }
+    },
+    "compound-engineering-plugin": {
+      "source": {
+        "source": "github",
+        "repo": "EveryInc/compound-engineering-plugin"
+      }
     }
   },
   "enabledPlugins": {
     "superpowers@superpowers-dev": true,
-    "android-reverse-engineering@android-reverse-engineering-skill": true
+    "android-reverse-engineering@android-reverse-engineering-skill": true,
+    "compound-engineering@compound-engineering-plugin": true
   },
   "hooks": {
     "SessionStart": [
