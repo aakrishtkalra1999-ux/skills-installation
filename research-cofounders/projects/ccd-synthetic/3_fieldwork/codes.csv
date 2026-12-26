@@ -1,0 +1,54 @@
+input_id,method,situation,code,theme,quote,drawn_by
+I01,interview,"lapsed, home",permission to sit,"Paying for a seat, not a coffee",Nobody said get up.,ai
+I01,interview,"lapsed, home",seat without hovering,"Paying for a seat, not a coffee",If I can sit and nobody is hovering,ai
+I01,interview,"lapsed, home",comfort on a bad day,"Warm memory, no present need",I was crying into it and the waiter boy pretended very hard not to see,ai
+I01,interview,"lapsed, home",not on my way,"Drifted away, no decision",It's not on my way. That's the real thing.,ai
+I01,interview,"lapsed, home",sticky table,Let down by upkeep,the table was sticky and they said half the menu is not available,ai
+I01,interview,"lapsed, home",surprised it exists,Is it even open?,"Surprised. Like, it's still there?",ai
+I01,interview,"lapsed, home",family voice on money,Price needs a reason,Above that my husband's voice comes in my head.,ai
+I01,interview,"lapsed, home",needs an excuse to go,Fear of looking out of place,Weekend café means explaining.,ai
+I01,interview,"lapsed, home",plans die in the chat,The group decides,Finally plan is dead,ai
+I02,interview,"current, alone",own table away from PG,"Paying for a seat, not a coffee",Sometimes you want one table which is yours.,ai
+I02,interview,"current, alone",nowhere else lets you sit,"Paying for a seat, not a coffee",McDonald's they look at you if you sit long.,ai
+I02,interview,"current, alone",feels like it will close,Is it even open?,But sometimes it feels like it will close.,ai
+I02,interview,"current, alone",menu not available,Let down by upkeep,Half the menu was not there.,ai
+I02,interview,"current, alone",poor food,Let down by upkeep,Sandwich was cold in middle.,ai
+I02,interview,"current, alone",only worth it if sitting,Price needs a reason,"If I have to drink and get up, then two hundred rupees is too much.",ai
+I02,interview,"current, alone",did not know the words,Fear of looking out of place,They asked size and I didn't know the words.,ai
+I02,interview,"current, alone",comfort on a bad day,"Warm memory, no present need","He didn't want to go home, so we sat till evening.",ai
+I03,interview,"newer cafés, student",never comes to mind,"Drifted away, no decision",It doesn't come in my head.,ai
+I03,interview,"newer cafés, student",not shared by friends,The group decides,Nobody I know puts a story from there.,ai
+I03,interview,"newer cafés, student",others decide,The group decides,I never decide.,ai
+I03,interview,"newer cafés, student",did not know the words,Fear of looking out of place,The guy asked which beans. I said normal. He did a small smile.,ai
+I03,interview,"newer cafés, student",assumed costly,Price needs a reason,"I assume it's costly. I haven't checked, to be fair.",ai
+I03,interview,"newer cafés, student",empty is odd,Is it even open?,"But empty is also a little weird, no?",ai
+I03,interview,"newer cafés, student",picks the new place anyway,Unmoved whatever changes,"I'll say hundred and still go to the new place, probably.",ai
+I03,interview,"newer cafés, student",plug point,"Paying for a seat, not a coffee",there was a charging point near me,ai
+I04,interview,"chai stall, job hunt",pays only for chair and AC,Price needs a reason,Above that you're paying for chair and AC.,ai
+I04,interview,"chai stall, job hunt",plug and no pressure,"Paying for a seat, not a coffee",I want a plug point and nobody asking me to order.,ai
+I04,interview,"chai stall, job hunt",not my thing,Unmoved whatever changes,It's not my thing.,ai
+I04,interview,"chai stall, job hunt",offers will not work,Unmoved whatever changes,"You can put offer also, I'll not go specially.",ai
+I04,interview,"chai stall, job hunt",out of place,Fear of looking out of place,I had my interview file in a plastic cover and everyone had laptops.,ai
+G01,focus group,"lapsed, group",nothing happened,"Drifted away, no decision",Nothing happened! That's the thing.,ai
+G01,focus group,"lapsed, group",nobody suggests it,"Drifted away, no decision","Nobody says ""chalo CCD"".",ai
+G01,focus group,"lapsed, group",sticky table,Let down by upkeep,"The table was sticky, the AC was not on",ai
+G01,focus group,"lapsed, group",surprised it exists,Is it even open?,"I feel, is it still open?",ai
+G01,focus group,"lapsed, group",nearest one closed,Is it even open?,"Mine closed. Shutter down, the red board still there.",ai
+G01,focus group,"lapsed, group",comfort on a bad day,"Warm memory, no present need","So birthday plus breakup, one bill.",ai
+G01,focus group,"lapsed, group",sad for a day only,"Warm memory, no present need",You'd feel bad for one day about a place you don't go to.,ai
+G01,focus group,"lapsed, group",time to waste,"Paying for a seat, not a coffee",The sofa where you could waste time. New places want you to finish and go.,ai
+G01,focus group,"lapsed, group",plug point,"Paying for a seat, not a coffee",So you paid for the plug point.,ai
+G01,focus group,"lapsed, group",performing,Fear of looking out of place,why should I perform for coffee?,ai
+G01,focus group,"lapsed, group",not worth it now,Price needs a reason,For that money I expect it to be good.,ai
+G01,focus group,"lapsed, group",no need,Unmoved whatever changes,Nothing will make me. I'm telling frankly.,ai
+G01,focus group,"lapsed, group",friends took me,The group decides,"I went only because friends took. When they stopped, I stopped.",ai
+G01,focus group,"lapsed, group",left behind,Let down by upkeep,"It feels left behind. Same chairs, same menu.",ai
+I05,interview,"lapsed, runs the home",nothing happened,"Drifted away, no decision",nothing happened as such,ai
+I05,interview,"lapsed, runs the home",someone to go with,The group decides,somebody to go with. That is main.,ai
+I05,interview,"lapsed, runs the home",plans die in the chat,The group decides,Finished. Nobody confirms.,ai
+I05,interview,"lapsed, runs the home",sticky table,Let down by upkeep,the table was a bit sticky and half the things on the menu were not there,ai
+I05,interview,"lapsed, runs the home",weighs it against other spending,Price needs a reason,this much is my recharge and threading both,ai
+I05,interview,"lapsed, runs the home",did not know the words,Fear of looking out of place,"I didn't know what to say, so I said ""same as you"".",ai
+I05,interview,"lapsed, runs the home",needs an excuse to go,Fear of looking out of place,"""where, with whom, when coming"" is there",ai
+I05,interview,"lapsed, runs the home",seat without hovering,"Paying for a seat, not a coffee",they don't look at me if I sit one hour,ai
+I05,interview,"lapsed, runs the home",sad for a day only,"Warm memory, no present need",I felt little bad for one minute,ai

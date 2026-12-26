@@ -1,0 +1,218 @@
+{
+  "title": "Places you go for coffee",
+  "intro": "A short survey about cafés, about 4 minutes. There are no right answers. We do not ask for your name.",
+  "questions": [
+    {
+      "id": "AGE",
+      "text": "How old are you?",
+      "type": "choice",
+      "options": [
+        "18-21",
+        "22-24",
+        "25-29",
+        "30-34"
+      ]
+    },
+    {
+      "id": "SPEND",
+      "text": "How much do you have to spend on yourself in a month?",
+      "type": "choice",
+      "options": [
+        "Under ₹3,000",
+        "₹3,000 to ₹8,000",
+        "₹8,000 to ₹20,000",
+        "Above ₹20,000"
+      ]
+    },
+    {
+      "id": "LAST",
+      "text": "When did you last visit a Café Coffee Day?",
+      "type": "choice",
+      "options": [
+        "In the last 3 months",
+        "3 months to 2 years ago",
+        "More than 2 years ago",
+        "Never"
+      ]
+    },
+    {
+      "id": "NEAR",
+      "text": "Is there an open Café Coffee Day within 15 minutes of where you live, study or work?",
+      "type": "choice",
+      "options": [
+        "Yes",
+        "No",
+        "Not sure"
+      ]
+    },
+    {
+      "id": "OCC",
+      "text": "When would a café suit you best?",
+      "type": "choice",
+      "options": [
+        "Sitting alone for a while",
+        "Meeting friends",
+        "Working or studying",
+        "A date",
+        "A stop on a journey",
+        "I rarely want a café"
+      ]
+    },
+    {
+      "id": "W1",
+      "text": "Café Coffee Day brings back good memories.",
+      "type": "likert",
+      "construct": "Warm memories"
+    },
+    {
+      "id": "W2",
+      "text": "I would feel sad if every Café Coffee Day closed.",
+      "type": "likert",
+      "construct": "Warm memories"
+    },
+    {
+      "id": "U1",
+      "text": "I expect a Café Coffee Day to be clean and well kept.",
+      "type": "likert",
+      "construct": "Upkeep trust"
+    },
+    {
+      "id": "U2",
+      "text": "I trust Café Coffee Day to taste the same each time.",
+      "type": "likert",
+      "construct": "Upkeep trust"
+    },
+    {
+      "id": "U3",
+      "text": "I expect most of the menu to be available there.",
+      "type": "likert",
+      "construct": "Upkeep trust"
+    },
+    {
+      "id": "S1",
+      "text": "At Café Coffee Day I can sit as long as I like.",
+      "type": "likert",
+      "construct": "Room to sit"
+    },
+    {
+      "id": "S2",
+      "text": "Nobody would hurry me there.",
+      "type": "likert",
+      "construct": "Room to sit"
+    },
+    {
+      "id": "F1",
+      "text": "I would happily suggest Café Coffee Day to my friends.",
+      "type": "likert",
+      "construct": "Fits my friends"
+    },
+    {
+      "id": "F2",
+      "text": "My friends would say yes to meeting there.",
+      "type": "likert",
+      "construct": "Fits my friends"
+    },
+    {
+      "id": "F3",
+      "text": "I would post a photo from a Café Coffee Day.",
+      "type": "likert",
+      "construct": "Fits my friends"
+    },
+    {
+      "id": "V1",
+      "text": "Café Coffee Day is worth what it charges.",
+      "type": "likert",
+      "construct": "Worth the price"
+    },
+    {
+      "id": "V2",
+      "text": "I could have a coffee there without worrying about the bill.",
+      "type": "likert",
+      "construct": "Worth the price"
+    },
+    {
+      "id": "WHY",
+      "text": "What is the main reason you do not go to Café Coffee Day more often?",
+      "type": "choice",
+      "options": [
+        "It is not clean or well kept",
+        "The food and drinks are not good enough",
+        "It costs too much for what it is",
+        "It feels dated",
+        "It never comes to mind",
+        "There is none near me",
+        "My friends choose other places",
+        "I prefer chai stalls or home"
+      ]
+    },
+    {
+      "id": "PAY",
+      "text": "What is the most you would pay for a coffee there?",
+      "type": "choice",
+      "options": [
+        "Up to ₹80",
+        "₹81 to ₹120",
+        "₹121 to ₹180",
+        "Above ₹180"
+      ]
+    },
+    {
+      "id": "RETURN",
+      "text": "If your nearest Café Coffee Day were cleaned up and refreshed, would you visit it in the next 3 months?",
+      "type": "choice",
+      "options": [
+        "Definitely",
+        "Probably",
+        "Might or might not",
+        "Probably not",
+        "Definitely not"
+      ]
+    }
+  ],
+  "outcome": {
+    "question": "RETURN",
+    "yes": [
+      "Definitely",
+      "Probably"
+    ],
+    "label": "would visit a refreshed CCD in 3 months"
+  },
+  "criteria_basis": "Thresholds are first guesses, set before simulating. Agree them with whoever owns the decision before the real survey goes out.",
+  "criteria": [
+    {
+      "name": "People still feel something for CCD",
+      "question": "W1",
+      "min_share": 0.5
+    },
+    {
+      "name": "The main barrier is one a refit or a campaign can fix",
+      "question": "WHY",
+      "values": [
+        "It is not clean or well kept",
+        "The food and drinks are not good enough",
+        "It costs too much for what it is",
+        "It feels dated",
+        "It never comes to mind"
+      ],
+      "min_share": 0.5
+    },
+    {
+      "name": "Enough would come back",
+      "question": "RETURN",
+      "values": [
+        "Definitely",
+        "Probably"
+      ],
+      "min_share": 0.3
+    },
+    {
+      "name": "They would pay over ₹120 for a coffee",
+      "question": "PAY",
+      "values": [
+        "₹121 to ₹180",
+        "Above ₹180"
+      ],
+      "min_share": 0.4
+    }
+  ]
+}

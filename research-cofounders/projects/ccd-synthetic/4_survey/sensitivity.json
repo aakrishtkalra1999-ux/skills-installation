@@ -1,0 +1,23 @@
+{
+  "runs": 300,
+  "seed": 7,
+  "n": 10000,
+  "criteria": {
+    "People still feel something for CCD": [
+      0.2677,
+      0.5171
+    ],
+    "The main barrier is one a refit or a campaign can fix": [
+      0.6489,
+      0.7341
+    ],
+    "Enough would come back": [
+      0.116,
+      0.3983
+    ],
+    "They would pay over ₹120 for a coffee": [
+      0.369,
+      0.468
+    ]
+  }
+}

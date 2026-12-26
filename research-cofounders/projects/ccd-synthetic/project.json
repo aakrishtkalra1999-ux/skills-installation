@@ -1,0 +1,16 @@
+{
+  "name": "ccd-synthetic",
+  "mode": "synthetic",
+  "question": "Should Café Coffee Day invest in repositioning its cafés for 18-34s, instead of running them for cash?",
+  "decision_criteria": [
+    "Lapsed visitors still feel something for CCD that a rival cannot claim",
+    "What keeps them away can be fixed by CCD",
+    "Enough of them would return, at prices that make a café profitable"
+  ],
+  "guide_url": "https://claude.ai/artifact/5AuBupHzYPHSKkgnAiUxhb",
+  "gold": {},
+  "targets": {
+    "interviews": 100,
+    "focus_groups": 5
+  }
+}

@@ -1,0 +1,369 @@
+{
+  "note": "Every number here is an assumption. 'basis' says what it leans on. Means run 1 to 5 and are pulled towards 3 because AI respondents overstate.",
+  "constructs": [
+    "Warm memories",
+    "Upkeep trust",
+    "Room to sit",
+    "Fits my friends",
+    "Worth the price"
+  ],
+  "person_sd": 0.8,
+  "uncertainty": {
+    "weights": 30,
+    "means": 0.4,
+    "outcome": 0.5
+  },
+  "outcome_model": {
+    "basis": "Guess. Weights follow how often each theme was given as a reason in the pilot.",
+    "intercept": -0.9,
+    "weights": {
+      "Warm memories": 0.2,
+      "Upkeep trust": 0.35,
+      "Room to sit": 0.2,
+      "Fits my friends": 0.4,
+      "Worth the price": 0.4
+    }
+  },
+  "archetypes": [
+    {
+      "name": "Warm but scattered",
+      "weight": 0.3,
+      "basis": "P001, P024, P030, P032; insight S13. Weight is a guess.",
+      "means": {
+        "Warm memories": 3.9,
+        "Upkeep trust": 2.8,
+        "Room to sit": 3.4,
+        "Fits my friends": 2.8,
+        "Worth the price": 2.8
+      },
+      "choices": {
+        "AGE": {
+          "18-21": 5,
+          "22-24": 15,
+          "25-29": 40,
+          "30-34": 40
+        },
+        "SPEND": {
+          "Under ₹3,000": 20,
+          "₹3,000 to ₹8,000": 42,
+          "₹8,000 to ₹20,000": 30,
+          "Above ₹20,000": 8
+        },
+        "LAST": {
+          "In the last 3 months": 5,
+          "3 months to 2 years ago": 30,
+          "More than 2 years ago": 65,
+          "Never": 0
+        },
+        "NEAR": {
+          "Yes": 30,
+          "No": 35,
+          "Not sure": 35
+        },
+        "OCC": {
+          "Sitting alone for a while": 15,
+          "Meeting friends": 45,
+          "Working or studying": 12,
+          "A date": 5,
+          "A stop on a journey": 13,
+          "I rarely want a café": 10
+        },
+        "WHY": {
+          "It is not clean or well kept": 10,
+          "The food and drinks are not good enough": 8,
+          "It costs too much for what it is": 12,
+          "It feels dated": 10,
+          "It never comes to mind": 25,
+          "There is none near me": 20,
+          "My friends choose other places": 12,
+          "I prefer chai stalls or home": 3
+        },
+        "PAY": {
+          "Up to ₹80": 12,
+          "₹81 to ₹120": 33,
+          "₹121 to ₹180": 42,
+          "Above ₹180": 13
+        },
+        "RETURN": {
+          "Definitely": 5,
+          "Probably": 20,
+          "Might or might not": 35,
+          "Probably not": 25,
+          "Definitely not": 15
+        }
+      }
+    },
+    {
+      "name": "Let down",
+      "weight": 0.2,
+      "basis": "P017, P040; insights S14 and S19. Weight is a guess.",
+      "means": {
+        "Warm memories": 3.2,
+        "Upkeep trust": 2.0,
+        "Room to sit": 2.9,
+        "Fits my friends": 2.4,
+        "Worth the price": 2.0
+      },
+      "choices": {
+        "AGE": {
+          "18-21": 8,
+          "22-24": 27,
+          "25-29": 38,
+          "30-34": 27
+        },
+        "SPEND": {
+          "Under ₹3,000": 20,
+          "₹3,000 to ₹8,000": 42,
+          "₹8,000 to ₹20,000": 30,
+          "Above ₹20,000": 8
+        },
+        "LAST": {
+          "In the last 3 months": 15,
+          "3 months to 2 years ago": 45,
+          "More than 2 years ago": 40,
+          "Never": 0
+        },
+        "NEAR": {
+          "Yes": 50,
+          "No": 20,
+          "Not sure": 30
+        },
+        "OCC": {
+          "Sitting alone for a while": 20,
+          "Meeting friends": 35,
+          "Working or studying": 20,
+          "A date": 8,
+          "A stop on a journey": 10,
+          "I rarely want a café": 7
+        },
+        "WHY": {
+          "It is not clean or well kept": 25,
+          "The food and drinks are not good enough": 22,
+          "It costs too much for what it is": 25,
+          "It feels dated": 12,
+          "It never comes to mind": 5,
+          "There is none near me": 3,
+          "My friends choose other places": 5,
+          "I prefer chai stalls or home": 3
+        },
+        "PAY": {
+          "Up to ₹80": 18,
+          "₹81 to ₹120": 42,
+          "₹121 to ₹180": 32,
+          "Above ₹180": 8
+        },
+        "RETURN": {
+          "Definitely": 5,
+          "Probably": 20,
+          "Might or might not": 35,
+          "Probably not": 25,
+          "Definitely not": 15
+        }
+      }
+    },
+    {
+      "name": "Quiet seat regular",
+      "weight": 0.12,
+      "basis": "P026; insights S15 and S18. Weight follows the quota for people who still go.",
+      "means": {
+        "Warm memories": 3.4,
+        "Upkeep trust": 2.9,
+        "Room to sit": 3.9,
+        "Fits my friends": 3.0,
+        "Worth the price": 3.0
+      },
+      "choices": {
+        "AGE": {
+          "18-21": 15,
+          "22-24": 30,
+          "25-29": 30,
+          "30-34": 25
+        },
+        "SPEND": {
+          "Under ₹3,000": 25,
+          "₹3,000 to ₹8,000": 45,
+          "₹8,000 to ₹20,000": 25,
+          "Above ₹20,000": 5
+        },
+        "LAST": {
+          "In the last 3 months": 85,
+          "3 months to 2 years ago": 15,
+          "More than 2 years ago": 0,
+          "Never": 0
+        },
+        "NEAR": {
+          "Yes": 95,
+          "No": 3,
+          "Not sure": 2
+        },
+        "OCC": {
+          "Sitting alone for a while": 45,
+          "Meeting friends": 20,
+          "Working or studying": 20,
+          "A date": 2,
+          "A stop on a journey": 10,
+          "I rarely want a café": 3
+        },
+        "WHY": {
+          "It is not clean or well kept": 15,
+          "The food and drinks are not good enough": 18,
+          "It costs too much for what it is": 28,
+          "It feels dated": 8,
+          "It never comes to mind": 5,
+          "There is none near me": 5,
+          "My friends choose other places": 16,
+          "I prefer chai stalls or home": 5
+        },
+        "PAY": {
+          "Up to ₹80": 12,
+          "₹81 to ₹120": 40,
+          "₹121 to ₹180": 38,
+          "Above ₹180": 10
+        },
+        "RETURN": {
+          "Definitely": 20,
+          "Probably": 35,
+          "Might or might not": 28,
+          "Probably not": 12,
+          "Definitely not": 5
+        }
+      }
+    },
+    {
+      "name": "New café crowd",
+      "weight": 0.2,
+      "basis": "P021; insights S04 and S06. Weight is a guess.",
+      "means": {
+        "Warm memories": 2.3,
+        "Upkeep trust": 2.8,
+        "Room to sit": 3.0,
+        "Fits my friends": 2.0,
+        "Worth the price": 2.6
+      },
+      "choices": {
+        "AGE": {
+          "18-21": 48,
+          "22-24": 32,
+          "25-29": 14,
+          "30-34": 6
+        },
+        "SPEND": {
+          "Under ₹3,000": 40,
+          "₹3,000 to ₹8,000": 38,
+          "₹8,000 to ₹20,000": 18,
+          "Above ₹20,000": 4
+        },
+        "LAST": {
+          "In the last 3 months": 5,
+          "3 months to 2 years ago": 20,
+          "More than 2 years ago": 35,
+          "Never": 40
+        },
+        "NEAR": {
+          "Yes": 25,
+          "No": 20,
+          "Not sure": 55
+        },
+        "OCC": {
+          "Sitting alone for a while": 10,
+          "Meeting friends": 42,
+          "Working or studying": 22,
+          "A date": 16,
+          "A stop on a journey": 5,
+          "I rarely want a café": 5
+        },
+        "WHY": {
+          "It is not clean or well kept": 4,
+          "The food and drinks are not good enough": 8,
+          "It costs too much for what it is": 12,
+          "It feels dated": 20,
+          "It never comes to mind": 28,
+          "There is none near me": 8,
+          "My friends choose other places": 18,
+          "I prefer chai stalls or home": 2
+        },
+        "PAY": {
+          "Up to ₹80": 18,
+          "₹81 to ₹120": 37,
+          "₹121 to ₹180": 34,
+          "Above ₹180": 11
+        },
+        "RETURN": {
+          "Definitely": 5,
+          "Probably": 20,
+          "Might or might not": 35,
+          "Probably not": 25,
+          "Definitely not": 15
+        }
+      }
+    },
+    {
+      "name": "Not for me",
+      "weight": 0.18,
+      "basis": "P022, P038, P039, P045; no published source. Weight follows the quota for people who hardly care.",
+      "means": {
+        "Warm memories": 2.4,
+        "Upkeep trust": 2.8,
+        "Room to sit": 2.8,
+        "Fits my friends": 2.1,
+        "Worth the price": 2.0
+      },
+      "choices": {
+        "AGE": {
+          "18-21": 28,
+          "22-24": 24,
+          "25-29": 24,
+          "30-34": 24
+        },
+        "SPEND": {
+          "Under ₹3,000": 48,
+          "₹3,000 to ₹8,000": 36,
+          "₹8,000 to ₹20,000": 13,
+          "Above ₹20,000": 3
+        },
+        "LAST": {
+          "In the last 3 months": 3,
+          "3 months to 2 years ago": 17,
+          "More than 2 years ago": 50,
+          "Never": 30
+        },
+        "NEAR": {
+          "Yes": 25,
+          "No": 25,
+          "Not sure": 50
+        },
+        "OCC": {
+          "Sitting alone for a while": 10,
+          "Meeting friends": 15,
+          "Working or studying": 8,
+          "A date": 3,
+          "A stop on a journey": 19,
+          "I rarely want a café": 45
+        },
+        "WHY": {
+          "It is not clean or well kept": 3,
+          "The food and drinks are not good enough": 4,
+          "It costs too much for what it is": 30,
+          "It feels dated": 2,
+          "It never comes to mind": 10,
+          "There is none near me": 5,
+          "My friends choose other places": 4,
+          "I prefer chai stalls or home": 42
+        },
+        "PAY": {
+          "Up to ₹80": 52,
+          "₹81 to ₹120": 33,
+          "₹121 to ₹180": 12,
+          "Above ₹180": 3
+        },
+        "RETURN": {
+          "Definitely": 3,
+          "Probably": 12,
+          "Might or might not": 30,
+          "Probably not": 30,
+          "Definitely not": 25
+        }
+      }
+    }
+  ]
+}

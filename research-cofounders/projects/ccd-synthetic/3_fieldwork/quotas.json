@@ -1,0 +1,146 @@
+{
+  "basis": "All shares are planning guesses for urban 18 to 34 year olds who go to cafés. None comes from a published census of café-goers. Replace them when real data exists.",
+  "quotas": {
+    "age": {
+      "18-21": 26,
+      "22-24": 24,
+      "25-29": 28,
+      "30-34": 22
+    },
+    "gender": {
+      "Woman": 49,
+      "Man": 50,
+      "Non-binary": 1
+    },
+    "city": {
+      "Delhi NCR": 17,
+      "Mumbai": 14,
+      "Bengaluru": 14,
+      "Hyderabad": 8,
+      "Chennai": 7,
+      "Pune": 7,
+      "Kolkata": 6,
+      "Ahmedabad": 6,
+      "Lucknow": 5,
+      "Indore": 4,
+      "Kochi": 4,
+      "Jaipur": 4,
+      "Mangaluru": 2,
+      "Guwahati": 2
+    },
+    "work": {
+      "18-21": {
+        "Student": 82,
+        "Shop, sales or delivery work": 7,
+        "Looking for work": 6,
+        "Freelancer": 5
+      },
+      "22-24": {
+        "Student": 38,
+        "Office job": 34,
+        "Looking for work": 12,
+        "Shop, sales or delivery work": 10,
+        "Freelancer": 6
+      },
+      "25-29": {
+        "Office job": 60,
+        "Shop, sales or delivery work": 11,
+        "Freelancer": 10,
+        "Own small business": 9,
+        "Student": 6,
+        "Homemaker": 4
+      },
+      "30-34": {
+        "Office job": 58,
+        "Own small business": 16,
+        "Homemaker": 10,
+        "Shop, sales or delivery work": 9,
+        "Freelancer": 7
+      }
+    },
+    "monthly_spending_money": {
+      "18-21": {
+        "Under ₹3,000": 62,
+        "₹3,000 to ₹8,000": 32,
+        "₹8,000 to ₹20,000": 6
+      },
+      "22-24": {
+        "Under ₹3,000": 38,
+        "₹3,000 to ₹8,000": 44,
+        "₹8,000 to ₹20,000": 18
+      },
+      "25-29": {
+        "Under ₹3,000": 16,
+        "₹3,000 to ₹8,000": 42,
+        "₹8,000 to ₹20,000": 33,
+        "Above ₹20,000": 9
+      },
+      "30-34": {
+        "Under ₹3,000": 14,
+        "₹3,000 to ₹8,000": 38,
+        "₹8,000 to ₹20,000": 32,
+        "Above ₹20,000": 16
+      }
+    },
+    "lives_with": {
+      "18-21": {
+        "Parents": 62,
+        "Hostel or PG": 34,
+        "Flatmates": 4
+      },
+      "22-24": {
+        "Parents": 50,
+        "Hostel or PG": 32,
+        "Flatmates": 18
+      },
+      "25-29": {
+        "Parents": 42,
+        "Flatmates": 22,
+        "Hostel or PG": 14,
+        "Partner or own family": 22
+      },
+      "30-34": {
+        "Partner or own family": 62,
+        "Parents": 28,
+        "Flatmates": 10
+      }
+    },
+    "food": {
+      "Vegetarian": 36,
+      "Eats everything": 54,
+      "Eggs but no meat": 10
+    },
+    "cafe_type": {
+      "18-21": {
+        "Went to CCD years ago, has stopped": 18,
+        "Still goes to CCD": 10,
+        "Goes to newer cafés, never really CCD": 48,
+        "Hardly cares about cafés, prefers chai stalls or home": 24
+      },
+      "22-24": {
+        "Went to CCD years ago, has stopped": 34,
+        "Still goes to CCD": 14,
+        "Goes to newer cafés, never really CCD": 34,
+        "Hardly cares about cafés, prefers chai stalls or home": 18
+      },
+      "25-29": {
+        "Went to CCD years ago, has stopped": 54,
+        "Still goes to CCD": 16,
+        "Goes to newer cafés, never really CCD": 16,
+        "Hardly cares about cafés, prefers chai stalls or home": 14
+      },
+      "30-34": {
+        "Went to CCD years ago, has stopped": 56,
+        "Still goes to CCD": 16,
+        "Goes to newer cafés, never really CCD": 12,
+        "Hardly cares about cafés, prefers chai stalls or home": 16
+      }
+    },
+    "temperament": {
+      "Chatty": 25,
+      "Reserved, short answers": 30,
+      "Sceptical": 20,
+      "Easygoing": 25
+    }
+  }
+}
